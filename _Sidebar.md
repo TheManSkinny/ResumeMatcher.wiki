@@ -1,0 +1,13 @@
+# _Sidebar.md
+[[Home]]
+[[Getting Started]]
+[[Architecture]]
+[[Data Model]]
+[[API]]
+[[UI Guide]]
+[[Configuration]]
+[[Deployment]]
+[[Troubleshooting]]
+[[FAQ]]
+[[Contributing]]
+[[Roadmap]]
